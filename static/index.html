@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中国象棋 - 人机对战</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 中国象棋</h1>
+        <div class="game-wrapper">
+            <div class="board-container">
+                <canvas id="board" width="540" height="600"></canvas>
+            </div>
+            <div class="side-panel">
+                <div class="panel-section">
+                    <h3>游戏状态</h3>
+                    <div id="status" class="status">等待开始...</div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>难度选择</h3>
+                    <div class="difficulty-select">
+                        <button id="diff-easy" class="diff-btn">简单</button>
+                        <button id="diff-medium" class="diff-btn active">中等</button>
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>选择颜色</h3>
+                    <div class="color-select">
+                        <button id="color-red" class="color-btn active">执红先手</button>
+                        <button id="color-black" class="color-btn">执黑后手</button>
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <button id="btn-new-game" class="action-btn primary">新游戏</button>
+                    <button id="btn-undo" class="action-btn">悔棋</button>
+                </div>
+
+                <div class="panel-section">
+                    <h3>走子记录</h3>
+                    <div id="move-log" class="move-log"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/board_renderer.js"></script>
+    <script src="/js/game_controller.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>
